@@ -1,0 +1,21 @@
+{
+  "project_name": "範例專案_低算力360p教學片",
+  "resolution": "360p",
+  "model": "omni-1.2-flash",
+  "shots": [
+    {
+      "id": "S01",
+      "duration": 6,
+      "start_frame": "02_關鍵影格/KF_01.png",
+      "prompt": "Smooth cinematic push-in across a clean science workbench, warm studio key light, shallow depth of field.",
+      "narration": "今天我們示範如何用零顯卡電腦，透過三百六十 P 生成再升頻到一零八零 P。"
+    },
+    {
+      "id": "S02",
+      "duration": 4,
+      "start_frame": "02_關鍵影格/KF_02.png",
+      "prompt": "Macro tracking shot showing clear water swirling inside a transparent plastic bottle, crisp lighting.",
+      "narration": "先配音再量秒，畫面與聲音就能完美對齊。"
+    }
+  ]
+}

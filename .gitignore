@@ -1,0 +1,12 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+*.mp4
+*.wav
+*.mp3
+*.ts
+.flow_browser_profile/
+.flow_chrome_profile/
+*.cookies
+*.session
